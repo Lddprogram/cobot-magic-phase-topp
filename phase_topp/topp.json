@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "velocity_limits_rad_s": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+  ],
+  "acceleration_limits_rad_s2": [
+    6.0,
+    6.0,
+    6.0,
+    8.0,
+    10.0,
+    6.0
+  ]
+}

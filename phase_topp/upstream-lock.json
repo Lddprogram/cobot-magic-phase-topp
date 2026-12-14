@@ -1,0 +1,115 @@
+{
+  "repository": "https://github.com/undefeatedsoul/mobile-aloha-agilex",
+  "commit": "57554b89cbc555aac2637aa626f190994a58b9ce",
+  "compatibility_patch": "future annotations only, for ROS Noetic Python 3.8",
+  "files": [
+    {
+      "path": "__init__.py",
+      "upstream_sha256": "8a3f3f290bbd815519d153d006cde09bac6f4e141347048719f541502196a0c2",
+      "deployed_sha256": "333ebc862c92df45aa7b771456bb0ae5e776efa221a09fda2dc5f0b828a6dd87",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "constants.py",
+      "upstream_sha256": "2804769c73aa20237fdd812550f5186ebc88d7a80a90e9507bc31adf83ec4baa",
+      "deployed_sha256": "84b683963acdde88dadf8d0719555e4d9c985c656e14126efa4d3b118eeed1e7",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "env.py",
+      "upstream_sha256": "f218f99488bedb97772df31f76d33ab2e00a2a6e057621d8a1d5ca6a7f0db421",
+      "deployed_sha256": "4d02c9aaf8d2dea664909e7b901c3bf2f9fe32132b101f3956b182a1b852fd35",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "main.py",
+      "upstream_sha256": "fecccbd6b3cbcc280a21051e255ad9109004bbd2678528e9d767d3f25913eda7",
+      "deployed_sha256": "2ba6036d699caa35e66166bfe781b5b709b128aab3540228fc492d26eb2fa9a2",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "mit_controller.py",
+      "upstream_sha256": "3fd9912b42735b379de3e2751b517c11d1219bb5d4ca6a3b08310e521c506988",
+      "deployed_sha256": "9cabd1fffd34f25af00a81cecfe9c0446114f7515ba7c1fd3cd123a807dd0e3c",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/__init__.py",
+      "upstream_sha256": "41362a5ea4931c546433d4c48290c5707bf02dbbea1c3aafa9f43d1225e47003",
+      "deployed_sha256": "b45b9e14ee703adb5f118010b54274e2b49b76fcc9b308761608f6bbb4118be3",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/action_chunk_broker.py",
+      "upstream_sha256": "a35cf3b1c5e30412b1afe77c5315041dd631b8e5ac0f3be220190802f5d54e28",
+      "deployed_sha256": "fa8064ac3e7eb911d8b3125818e429b7e387ee0642ae5e330a7ba6a5e4ed7962",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/base_policy.py",
+      "upstream_sha256": "dad08485c9c55b69d270e65ea06459521fd28548fbec392d3163b7bc29623868",
+      "deployed_sha256": "428841efb982b80bcabb7912d52e5b61542dd9ddc098799e0c3f73f658abb112",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/image_tools.py",
+      "upstream_sha256": "2b806f7366bfeddb4ec7a56c8672bab3bf7cdcd2c1134513eaeeeb343dff9302",
+      "deployed_sha256": "7b207b7bcb024ffcb82dee1c6821670f19daa48ebb3a6980cc66843e6aec1c4d",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/msgpack_numpy.py",
+      "upstream_sha256": "f046dfc7358f5921bd3b7a5368eeac24b16f5a79567ab48a443719b219e03baf",
+      "deployed_sha256": "2b0b53d854959440751a7fa62ec85d0199031c0902c929572b6fc755eab7fd3d",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/runtime/agent.py",
+      "upstream_sha256": "e40d592c076f1953772e12e22eba20022f1b8ad7113ee95b2c4056ea7b96dccf",
+      "deployed_sha256": "d9e935b71ba1c7eeb395006afea0270b06ca386ac4684605f2ac04fa21514f00",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/runtime/agents/policy_agent.py",
+      "upstream_sha256": "547644fc647360bd914d936dc2a99948913e4b0547354126752fe6a79ed6d5fa",
+      "deployed_sha256": "7cccac3847f2e3cd6f7b37728f2448192200e59292d9cfd0a74768e8ae95b1fc",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/runtime/environment.py",
+      "upstream_sha256": "90a904edab736b420a1e1490709cdf9ba757947486fcdd0eeedbb12610034a8a",
+      "deployed_sha256": "270c8531b109e31e884b07a76fd08c612fec2a7b9e5eeaad9fbc29ca3f1b32aa",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/runtime/runtime.py",
+      "upstream_sha256": "c8605793c3dd53e6aed204ffa3b0f1701b09fc522771cb33503ff9cab270e33a",
+      "deployed_sha256": "d29fbd31521cf74ef5b7a3fa470e1aaddc28d7ba71b42a0a19680088fd6a08bd",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/runtime/subscriber.py",
+      "upstream_sha256": "039f7c856bcf6bc2b748c3813e4109c9d7da079c3bc574b5eff77d07b6bdee08",
+      "deployed_sha256": "d0899d876818406752c0081b28820f96e14b702df73f09ffbe70610a89e2f343",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "packages/openpi-client/src/openpi_client/websocket_client_policy.py",
+      "upstream_sha256": "67ae2172a71c5f1eaba864911ba43ae5151cab91f41593b8a4cc09a72b16348b",
+      "deployed_sha256": "278c28226d500fcd62fe42a59213a2c7ab0127067b0eeb5e31f2231bc8696404",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "real_env.py",
+      "upstream_sha256": "7f42852b262fdbc880b1370cdc70223f5370555b935e6c2aaf5270b033cd6d6d",
+      "deployed_sha256": "b3181248cd74e0c514221a25f45de6ff037fc9091f923e05d3b564502a8e4ee9",
+      "non_future_ast_equal": true
+    },
+    {
+      "path": "robot_utils.py",
+      "upstream_sha256": "cb558bbc3294a76d5b2ad7e02d4fda8adcfb814296b0e680fa98c72ef36b795b",
+      "deployed_sha256": "51db95af3ef9816947a629b00a8f9a2adb042bba9e0a0534bce218ef1240b93e",
+      "non_future_ast_equal": true
+    }
+  ]
+}
